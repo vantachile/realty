@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./vantachile-avatar.png" width="176" height="176" alt="vantachile" />
+<img src="./vantachile.png" width="176" height="176" alt="vantachile" />
 
 # VANTACHILE
 
